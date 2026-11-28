@@ -28,7 +28,7 @@ window.onload = () => {
 }
 
 async function getBotReply(userMessage) {
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=${api_key}`
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${api_key}`
 
     try {
         const response = await fetch(url, {
