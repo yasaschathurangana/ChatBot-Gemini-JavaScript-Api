@@ -1,0 +1,3 @@
+const GEMINI_API_KEY = {
+    API_KEY : "AQ.Ab8RN6IQoUsMbPJVa2fRGHwarxqkzVQFJCi2-5KP15cfZlwGlQ"
+}
